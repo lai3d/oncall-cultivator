@@ -1,0 +1,4 @@
+# 剧透与未脱敏素材，只留本地
+docs/outline.md
+private/
+.DS_Store
