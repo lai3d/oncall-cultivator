@@ -17,6 +17,7 @@
 ## 设定
 
 - [世界观、境界与术语对照](docs/worldbuilding.md)（无主线剧透）
+- [大纲](docs/outline.md)（**含主线剧透**，慎点）
 
 ## 说明
 
